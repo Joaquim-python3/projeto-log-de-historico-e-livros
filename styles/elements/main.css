@@ -1,0 +1,28 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid green;
+    width: 100%;
+}
+
+.main__top{
+    border: 1px solid green;
+    padding: var(--size-1);
+}
+
+.main__title{
+    font-size: var(--size-3);
+}
+
+.main__filters{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--size-1);
+}
+
+.main__view{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid red;
+
+}

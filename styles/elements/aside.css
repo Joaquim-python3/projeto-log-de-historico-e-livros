@@ -1,0 +1,26 @@
+.aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid red;
+    height: 100vh;
+}
+
+.aside__book-logo img{
+    width:150px
+}
+
+.aside__options{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: var(--size-1);
+}
+
+.aside__item{
+    font-size: var(--size-3);
+    border: 1px solid blue;
+    border-radius: 5px;
+    padding: 2px 5px;
+    
+}
