@@ -6,10 +6,8 @@
     <title>Document</title>
     <link rel="stylesheet" href="./styles/index.css">
     <link rel="shortcut icon" href="https://freesvg.org/img/1489798288.png" type="image/x-icon">
-    <!--
-    comentei para nao ficar chamando a API o tempo todo
-    quando quiser usar só descomentar
-    <script src="./scripts/api.js"></script>-->
+    <script type="module" src="./scripts/api.js" defer></script>
+    <script type="module" src="./scripts/search.js"></script>
 </head>
 <body>
     
@@ -41,12 +39,15 @@
                 <ol><input type="checkbox" id="">Autoajuda</ol>
             </ul>
 
-            <input type="text" id="" placeholder="Pesquise por um livro" >
+            <input type="text" id="searchBookTextArea" placeholder="Pesquise por um livro" >
+            <button id="searchButton">Pesquisar</button>
         </div>
 
         <div class="main__view">
             <div class="main__items">
-                main__items
+                <div id="list-books" class="main__books">
+                    <p>Carregando livros...</p>
+                </div>
             </div>
 
             <div class="main__data">
