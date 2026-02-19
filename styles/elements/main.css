@@ -31,6 +31,10 @@
   border: 1px solid blue;
 }
 
+.main__book-item h3{
+  font-size: var(--size-3);
+}
+
 .main__data {
   width: 50%;
   border: 1px solid purple;
