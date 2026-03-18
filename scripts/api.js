@@ -1,14 +1,9 @@
 export async function callApiBooks(bookName) {
   const url = "https://openlibrary.org/search.json?title="+bookName;
-  const headers = new Headers({
-    "User-Agent": "LOG-Books joaquimcabral.2014@gmail.com)",
-  });
+
   const options = {
     method: "GET",
-    headers: headers,
   };
-
-  var dataBooks;
 
   try {
     const response = await fetch(url, options); // Espera a resposta
